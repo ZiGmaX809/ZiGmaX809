@@ -5,8 +5,8 @@
 <br />
 
 <table>
-  <tr>
-    <td width="68%" valign="top">
+<tr>
+<td width="68%" valign="top">
 
 ### 📦 Open Source & Organizations
 
@@ -22,13 +22,13 @@
 > `> MAGI-01 // MELCHIOR · BALTHASAR · CASPER`  
 > `> STATUS: ALL SYSTEMS NOMINAL`
 
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/ZiGmaX809/ZiGmaX809/main/asuka_langley_shikinami.png" width="240" alt="Asuka Langley Shikinami" />
-      <br />
-      <sub><code>UNIT-02 // SYNC: 100%</code></sub>
-    </td>
-  </tr>
+</td>
+<td width="32%" align="center" valign="middle">
+<img src="https://raw.githubusercontent.com/ZiGmaX809/ZiGmaX809/main/asuka_langley_shikinami.png" width="240" alt="Asuka Langley Shikinami" />
+<br />
+<sub><code>UNIT-02 // SYNC: 100%</code></sub>
+</td>
+</tr>
 </table>
 
 <br />
