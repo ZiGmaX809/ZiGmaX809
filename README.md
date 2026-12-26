@@ -1,28 +1,36 @@
-<!--
-**ZiGmaX809/ZiGmaX809** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=A6E3A1&center=true&vCenter=true&width=520&lines=%24+whoami+%3E+ZiGmaX809;Local-First+Builder+%7C+Open+Source+Enthusiast" alt="Typing SVG" />
+</div>
 
-Here are some ideas to get you started:
+```toml
+# $ cat ~/.profile.toml
+[identity]
+handle = "ZiGmaX809"
+org    = "electron-vite"
+focus  = ["Desktop Apps", "Local-First AI", "CLI & Tooling"]
+stack  = ["Rust", "TypeScript", "React", "Tauri", "Electron"]
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📦 Open Source & Organizations
 
-[<img align="left" width="390" alt="🐟" src="https://raw.githubusercontent.com/ZiGmaX809/metrics/master/metrics.classic.svg">](#)
+| Project / Org | Description | Stars | npm (Weekly) |
+| :--- | :--- | :---: | :---: |
+| **[electron-vite](https://github.com/electron-vite)** `Org` | Build Electron apps with Vite — templates & plugins | [![Org Stars](https://img.shields.io/github/stars/electron-vite?style=flat-square&logo=github&label=&color=cba6f7&labelColor=1e1e2e)](https://github.com/electron-vite) | `-` |
+| **[CaseCat](https://github.com/ZiGmaX809/CaseCat)** | Local-first desktop workbench & AI harness | [![Stars](https://img.shields.io/github/stars/ZiGmaX809/CaseCat?style=flat-square&logo=github&label=&color=cba6f7&labelColor=1e1e2e)](https://github.com/ZiGmaX809/CaseCat) | `-` |
+| **[ofd2pdf-ts](https://github.com/ZiGmaX809/ofd2pdf-ts)** | Pure TS OFD (GB/T 33190) parser, SVG renderer & PDF converter | [![Stars](https://img.shields.io/github/stars/ZiGmaX809/ofd2pdf-ts?style=flat-square&logo=github&label=&color=cba6f7&labelColor=1e1e2e)](https://github.com/ZiGmaX809/ofd2pdf-ts) | [![npm](https://img.shields.io/npm/dw/ofd2pdf-ts?style=flat-square&logo=npm&label=&color=a6e3a1&labelColor=1e1e2e)](https://www.npmjs.com/package/ofd2pdf-ts) |
 
-[<img align="right" width="390" alt="🐟" src="https://raw.githubusercontent.com/ZiGmaX809/metrics/master/metrics.plugin.wakatime.svg">](#)
+### 🐍 Contribution Graph
 
-[<img align="right" width="390" alt="🐟" src="https://github-readme-stats.vercel.app/api?username=ZiGmaX809&hide_border=true&show_icons=true&theme=vue&bg_color=FF000000&text_color=777777">](#)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZiGmaX809/ZiGmaX809/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZiGmaX809/ZiGmaX809/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ZiGmaX809/ZiGmaX809/output/github-contribution-grid-snake.svg" />
+</picture>
 
-[<img align="right" width="390" alt="🐟" src="http://github-readme-streak-stats.herokuapp.com?user=ZiGmaX809&theme=vue&hide_border=true&&dates=777777&background=FF000000">](#)
-
-[<img align="right" width="390" alt="🐟" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZiGmaX809&hide=html&langs_count=8&layout=compact&hide_border=true&theme=vue&bg_color=FF000000&text_color=777777">](#)
-
-[<img align="right" width="390" alt="🐟" src="https://github-readme-stats.vercel.app/api/pin/?username=ZiGmaX809&repo=Dox&hide_border=true&theme=vue&bg_color=FF000000&text_color=777777">](#)
-
-[<img align="right" width="410" alt="🐟" src="https://raw.githubusercontent.com/ZiGmaX809/ZiGmaX809/main/asuka_langley_shikinami.png">](#)
+<details>
+  <summary><code>$ ls -a ~/.secrets</code></summary>
+  <br />
+  <div align="center">
+    <img width="360" alt="Asuka" src="https://raw.githubusercontent.com/ZiGmaX809/ZiGmaX809/main/asuka_langley_shikinami.png" />
+  </div>
+</details>
